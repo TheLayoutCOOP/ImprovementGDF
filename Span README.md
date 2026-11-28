@@ -11,7 +11,7 @@ Si encuentras algún error, problema con las canciones o pistas que no deberían
 Si tienes ideas para futuras actualizaciones, siéntete libre de compartirlas en la pestaña **Pull Requests** en GitHub.
 
 **Reglas para las solicitudes de IGDF (Lo que NO se agregará):**
-1. No envíes pull requests con ediciones NSFW o inapropiadas de ningún GJ_sheet — eso es todo.
+1. No envíes pull requests con ediciones NSFW o inapropiadas de ningún `GJ_sheet` — *eso es todo.*
 
 ¡Gracias por leer este `README.md`!
 
