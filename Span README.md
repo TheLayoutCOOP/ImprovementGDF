@@ -1,7 +1,7 @@
 # IGDF / ImprovementGDFools
 *Notas: Este paquete de texturas NO es solo un paquete de mejoras, es un paquete de texturas gracioso hecho para Geometry Dash 2.208.*
 
-**IGDF (ImprovementGDFools)** es un paquete de texturas básico para Geometry Dash que actualmente cambia las canciones y GJ_LaunchSheet.
+**IGDF (ImprovementGDFools)** es un paquete de texturas básico para Geometry Dash que actualmente cambia las **canciones** y **GJ_LaunchSheet**.
 
 **Versión actual**: `0.1.0-beta.1`
 
