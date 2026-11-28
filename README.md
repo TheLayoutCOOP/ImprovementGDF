@@ -1,17 +1,20 @@
 # IGDF / ImprovementGDFools
-*Notes : This Texture Pack NOT only Improvement, or Funny Texture Pack, and for 2.208*
 
-IGDF or ImprovementGDF is Basic Texture Pack for Geometry Dash, which only songs, and GJ_sheetlaunch changed
+*Notes: This Texture Pack is NOT just an improvement pack—it's a funny texture pack made for Geometry Dash 2.208*
 
-Current Version : 0.1.0-beta.1
+**IGDF (ImprovementGDFools)** is a basic texture pack for Geometry Dash that currently changes the **songs** and **GJ_LaunchSheet**.
 
-if you found an Bugs, Changes Song, or any Song Changes that not use for remix, please Feedback us on Issues Tab Github and it may tooks minutes, hours, or a months to fix it.
+**Current Version:** `0.1.0-beta.1`
+
+If you find any bugs, song issues, or tracks that shouldn't be used for remixes, please report them in the **Issues** tab on GitHub. Fixes may take anywhere from a few minutes or hours to a few months.
 
 ## Ideas for Future Updates
 
-if you had idea, Feedback us in Pull Requests Tab Github, Rules ideas NOT added to IGDF Request : 
-1. Do not pull request any s*xualized of any GJ_sheet *thats it*
+If you have ideas for future updates, feel free to share them in the **Pull Requests** tab on GitHub
 
-Thank you for reading this text README.md
+**Rules for IGDF Requests (What will NOT be added):**
+1. Do not submit pull requests with any NSFW/inappropriate edits of any `GJ_sheet` — *that's it*
 
--OppositionStridentCrisis (2026-09-20)
+Thank you for reading this `README.md`!
+
+—*(OppositionStridentCrisis 2026-09-10)*
