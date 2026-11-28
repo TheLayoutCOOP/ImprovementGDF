@@ -17,4 +17,4 @@ If you have ideas for future updates, feel free to share them in the **Pull Requ
 
 Thank you for reading this `README.md`!
 
-—*(OppositionStridentCrisis 2026-09-10)*
+—*TheLayoutCOOP (formerly OppositionStridentCrisis)*
