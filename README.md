@@ -17,4 +17,3 @@ If you have ideas for future updates, feel free to share them in the **Pull Requ
 
 Thank you for reading this `README.md`!
 
-—*TheLayoutCOOP (formerly OppositionStridentCrisis)*
