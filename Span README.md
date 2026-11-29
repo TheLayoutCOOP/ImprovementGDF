@@ -14,5 +14,3 @@ Si tienes ideas para futuras actualizaciones, siéntete libre de compartirlas en
 1. No envíes pull requests con ediciones NSFW o inapropiadas de ningún `GJ_sheet` — *eso es todo.*
 
 ¡Gracias por leer este `README.md`!
-
-–*TheLayoutCOOP (anteriormente OppositionStridentCrisis)*
