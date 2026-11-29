@@ -3,7 +3,7 @@
 
 **IGDF (ImprovementGDFools)** es un paquete de texturas básico para Geometry Dash que actualmente cambia las **canciones** y **GJ_LaunchSheet**.
 
-**Versión actual**: `0.1.0-beta.1`
+**Versión actual**: `0.1.0-beta.2`
 
 Si encuentras algún error, problema con las canciones o pistas que no deberían usarse para remixes, por favor repórtalo en la pestaña **Issues (Problemas)** en GitHub. Las correcciones pueden tardar desde unos pocos minutos u horas hasta algunos meses.
 
