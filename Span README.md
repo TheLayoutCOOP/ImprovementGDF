@@ -13,4 +13,6 @@ Si tienes ideas para futuras actualizaciones, siéntete libre de compartirlas en
 **Reglas para las solicitudes de IGDF (Lo que NO se agregará):**
 1. No envíes pull requests con ediciones NSFW o inapropiadas de ningún `GJ_sheet` — *eso es todo.*
 
+¡También pueden revisar nuestra pestaña [ImprovementGDNewsTab!](https://github.com/TheLayoutCOOP/ImprovementGDF/blob/main/ImprovementGDNewsTab.md)
+
 ¡Gracias por leer este `README.md`!
