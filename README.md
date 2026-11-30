@@ -1,6 +1,6 @@
 # IGDF / ImprovementGDFools
 
-*Notes: This Texture Pack is NOT just an improvement pack—it's a funny texture pack made for Geometry Dash 2.208*
+*Notes: This Texture Pack is NOT just an improvement pack—it's NOT a funny texture pack made for Geometry Dash 2.208*
 
 **IGDF (ImprovementGDFools)** is a basic texture pack for Geometry Dash that currently changes the **songs** and **GJ_LaunchSheet**.
 
