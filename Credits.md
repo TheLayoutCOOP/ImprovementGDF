@@ -11,4 +11,4 @@
 - Blast Processing Every End Remix by Tyron
 - [Deadlocked Swapped Blast Processing](https://www.youtube.com/watch?v=pZ_QXeNg6a0)
 
-*Notes : nothing*
+*Notes : v0.1.0-beta.3 added a GD menu theme, so the credits in the release*
